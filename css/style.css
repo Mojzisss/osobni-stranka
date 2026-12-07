@@ -34,6 +34,7 @@ nav ul {
 }
 
 .card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
   background-color: var(--bg-surface);
   padding: 1rem;
   border-radius: 8px;
@@ -47,6 +48,11 @@ nav ul {
   border-radius: 8px;
 }
 
+.card:hover {
+  transform: translateY(-4px);
+}
+
+
 table {
   width: 100%;
   border-collapse: collapse;
@@ -58,6 +64,9 @@ th,td {
   text-align: left;
 }
 
+a {
+  transition: color 0.2s ease;
+}
 
 
 
@@ -118,7 +127,11 @@ th,td {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  *,*::before,*::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
