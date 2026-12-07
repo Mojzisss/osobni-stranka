@@ -1,13 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.site-header,
+main,
+footer {
+  padding: 1rem;
+}
+
+main {
+  width: 100%;
+  margin: 0 auto;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+#projekty {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #000;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,td {
+  padding: 0.75rem;
+  border: 1px solid #333;
+  text-align: left;
+}
+
+
+
+
 @media (min-width: 40em) {
-  /* TODO */
+  #projekty {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  nav ul {
+    justify-content: flex-start;
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  main {
+    max-width: 60rem;
+  }
+
+  #projekty {
+    gap: 1.5rem;
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  main {
+    max-width: 80rem;
+  }
+
+  #projekty {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -32,10 +112,3 @@
   /* TODO */
 }
 
-.card img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  border: 1px solid #000;
-  border-radius: 8px;
-}
