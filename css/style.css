@@ -145,6 +145,22 @@ a {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  .card,table,th,td {
+    border: 2px solid CanvasText;
+    box-shadow: none;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 3px;
+  }
+
+  nav a {
+    border: 1px solid LinkText;
+  }
 }
 
